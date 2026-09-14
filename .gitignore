@@ -22,3 +22,6 @@ x86/
 *.exe
 *.pdb
 *.ilk
+
+# Word Document files
+~$*.docx

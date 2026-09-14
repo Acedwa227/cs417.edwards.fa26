@@ -7,28 +7,34 @@
 # report. For your array of words, use the Declaration of Independence (https://www.archives.gov/founding-
 # docs/declaration-transcript). How many times do the word "Rights" or "Right" show up?
 
-with open("declaration.txt", "r", encoding="utf-8") as file:
-    declaration_text = file.read()
+def main():
 
-declaration_text = declaration_text.replace("--", " ")
-words = declaration_text.split()
+    with open("declaration.txt", "r", encoding="utf-8") as file:
+        declaration_text = file.read()
 
-clean_words = []
+    declaration_text = declaration_text.replace("--", " ")
+    words = declaration_text.split()
 
-for word in words:
-    clean_word = word.strip(".,!?;:\"'()[]{}").lower()
-    clean_words.append(clean_word)
+    clean_words = []
 
-word_counts = {}
+    for word in words:
+        clean_word = word.strip(".,!?;:\"'()[]{}").lower()
+        clean_words.append(clean_word)
 
-for word in clean_words:
-    if word in word_counts:
-        word_counts[word] = word_counts[word] + 1
-    else:
-        word_counts[word] = 1
+    word_counts = {}
 
-print("Word Frequency Report")
-print("---------------------")
-print("right:", word_counts.get("right", 0))
-print("rights:", word_counts.get("rights", 0))
-print("total right/rights:", word_counts.get("right", 0) + word_counts.get("rights", 0))
+    for word in clean_words:
+        if word in word_counts:
+            word_counts[word] = word_counts[word] + 1
+        else:
+            word_counts[word] = 1
+
+    print("Word Frequency Report")
+    print("---------------------")
+    print("right:", word_counts.get("right", 0))
+    print("rights:", word_counts.get("rights", 0))
+    print("total:", word_counts.get("right", 0) + word_counts.get("rights", 0))
+
+
+if __name__ == "__main__":
+    main()
