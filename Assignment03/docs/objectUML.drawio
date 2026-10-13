@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="1KXwdk0HL5wcWQJ1PTWn">
+    <mxGraphModel dx="1201" dy="702" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cL3LWIFcR0BYCM2XJWH4-1" parent="1" style="html=1;whiteSpace=wrap;" value="&lt;div&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font face=&quot;Helvetica&quot;&gt;&lt;u&gt;deck: Tree&amp;lt;IndexCard&amp;gt;&lt;/u&gt;&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="190" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="cL3LWIFcR0BYCM2XJWH4-2" parent="1" style="html=1;whiteSpace=wrap;" value="&lt;p&gt;&lt;u&gt;rootNode: Tree&amp;lt;IndexCard&amp;gt;::Node&lt;br&gt;&lt;/u&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="250" x="145" y="229" as="geometry" />
+        </mxCell>
+        <mxCell id="cL3LWIFcR0BYCM2XJWH4-3" parent="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="230" x="155" y="256" as="geometry" />
+        </mxCell>
+        <mxCell id="cL3LWIFcR0BYCM2XJWH4-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;text-align: left;&quot;&gt;value = Card #50&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="140" y="259" as="geometry" />
+        </mxCell>
+        <mxCell id="cL3LWIFcR0BYCM2XJWH4-5" edge="1" parent="1" source="cL3LWIFcR0BYCM2XJWH4-2" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="cL3LWIFcR0BYCM2XJWH4-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="390" as="sourcePoint" />
+            <mxPoint x="450" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cL3LWIFcR0BYCM2XJWH4-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="root" vertex="1">
+          <mxGeometry height="30" width="60" x="220" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="cL3LWIFcR0BYCM2XJWH4-7" parent="1" style="html=1;whiteSpace=wrap;" value="&lt;p&gt;&lt;u&gt;leftNode: Tree&amp;lt;IndexCard&amp;gt;::Node&lt;br&gt;&lt;/u&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="250" x="10" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="cL3LWIFcR0BYCM2XJWH4-8" parent="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="230" x="20" y="387" as="geometry" />
+        </mxCell>
+        <mxCell id="cL3LWIFcR0BYCM2XJWH4-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;text-align: left;&quot;&gt;value = Card #25&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="5" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="cL3LWIFcR0BYCM2XJWH4-10" parent="1" style="html=1;whiteSpace=wrap;" value="&lt;p&gt;&lt;u&gt;rightNode: Tree&amp;lt;IndexCard&amp;gt;::Node&lt;br&gt;&lt;/u&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="60" width="250" x="285" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="cL3LWIFcR0BYCM2XJWH4-11" parent="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="230" x="295" y="387" as="geometry" />
+        </mxCell>
+        <mxCell id="cL3LWIFcR0BYCM2XJWH4-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;text-align: left;&quot;&gt;value = Card #75&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="280" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="cL3LWIFcR0BYCM2XJWH4-14" edge="1" parent="1" source="cL3LWIFcR0BYCM2XJWH4-7" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="cL3LWIFcR0BYCM2XJWH4-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="390" as="sourcePoint" />
+            <mxPoint x="450" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cL3LWIFcR0BYCM2XJWH4-15" edge="1" parent="1" source="cL3LWIFcR0BYCM2XJWH4-2" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="cL3LWIFcR0BYCM2XJWH4-10" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="431" as="sourcePoint" />
+            <mxPoint x="465" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cL3LWIFcR0BYCM2XJWH4-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="left" vertex="1">
+          <mxGeometry height="30" width="60" x="130" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="cL3LWIFcR0BYCM2XJWH4-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="right" vertex="1">
+          <mxGeometry height="30" width="60" x="340" y="310" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

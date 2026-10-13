@@ -25,3 +25,5 @@ x86/
 
 # Word Document files
 ~$*.docx
+
+out/
